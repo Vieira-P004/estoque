@@ -16,7 +16,7 @@ public class Produto {
 
     // ========= MÉTODOS ========
     // EXIBIR INFORMAÇÕES
-    // ADD PRODUTO ESTOQUE
+    // EDITAR PRODUTO
     // REMOVER PRODUTO ESTOQUE
     // CALC VALOR TOTAL ESTOQUE
 
@@ -27,9 +27,20 @@ public class Produto {
         System.out.println("Quantidade de estoque: "+quantEstoque);
     }
 
-    public void cadastrarProduto(int codigo, String nome, double preco, int quantEstoque){
-        int codigoP = codigo;
-        String nomeP = nome;
+    public void editarProduto(int novoCodigo, String novoNome, double novoPreco, int novoQuantEstoque){
+        codigo = novoCodigo;
+        nome = novoNome;
+        preco = novoPreco;
+        quantEstoque = novoQuantEstoque;
+    }
+
+    public void removerProduto(){
+
+    }
+
+    public double valorTotalEstoque(double totalEstoque){
+        // preco * quantEstoque
+        return totalEstoque = preco * quantEstoque;
     }
 
 }
